@@ -1,5 +1,3 @@
-# Export Kaso > Serveur
-
 ## Etape 1 : Export de Kaso vers notre serveur (FTP)
 
 ## Etape 2 : Intégrer les fichiers dans une base de données

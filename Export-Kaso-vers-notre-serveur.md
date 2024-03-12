@@ -8,6 +8,8 @@ Grâce à https://github.com/elefan-grenoble/kaso-tool
 
 ### Metabase
 
+Image Docker [ici](https://hub.docker.com/r/metabase/metabase)
+
 ### Outil gestion-produit
 
 Grâce à https://github.com/elefan-grenoble/gestion-produit-backend

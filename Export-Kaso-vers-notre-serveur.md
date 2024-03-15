@@ -22,4 +22,4 @@ Grâce à https://github.com/elefan-grenoble/gestion-produit-backend
 
 ### Outil observatoire-produit
 
-Grâce à https://github.com/qloridant/observatoire_produits
+Grâce à https://github.com/elefan-grenoble/observatoire_produits
